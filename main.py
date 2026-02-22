@@ -3,7 +3,7 @@ import os
 import random
 from botLogic import gen_pass, gen_emodji, flip_coin, gen_ecology
 
-bot = telebot.TeleBot("8038116058:AAHc1f0rx8A4L2PDP4OfTRO4cCtsWfI4yts")
+bot = telebot.TeleBot("")
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
@@ -50,5 +50,6 @@ def send_animals(message):
 def send_ecology(message):
     ecology = gen_ecology()
     bot.reply_to(message, f"Ключевые экологические угрозы на 2026 год: {ecology}")
+
 
 bot.polling()
